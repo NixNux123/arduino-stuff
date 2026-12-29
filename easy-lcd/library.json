@@ -1,0 +1,14 @@
+{
+  "name": "EasyLCD",
+  "version": "1.0.0",
+  "description": "A wrapper library for LiquidCrystal_PCF8574 with bar graph helpers.",
+  "keywords": "lcd, display, i2c, wrapper",
+  "frameworks": "arduino",
+  "platforms": "*",
+  "dependencies": {
+    "mathertel/LiquidCrystal_PCF8574": "^2.2.0"
+  },
+  "export": {
+    "include": ["EasyLCD.h", "EasyLCD.cpp", "library.json"]
+  }
+}
