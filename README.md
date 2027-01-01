@@ -1,3 +1,6 @@
+> [!NOTE]
+> As of now just a mirror of [nixnux123/arduino-stuff](https://git.fynncloud.net/nixnux123/arduino-stuff).
+
 # Arduino Stuff
 
 A dump of wrappers and small libraries I built for school.
